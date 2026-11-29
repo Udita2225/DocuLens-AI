@@ -1,0 +1,16 @@
+.vscode/
+doculens/.vscode/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+doculens/backend/.env
+doculens/backend/.env.*
+!doculens/backend/.env.example
+backend/data/
+doculens/backend/data/
+.pytest_cache/
